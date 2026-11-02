@@ -1,11 +1,11 @@
-Package: geolang
-Title: Clean and Analyze Census Household Language Data for Spatial Analysis
+Package: censusTrendR
+Title: Clean and Analyze Census Data for Spatial Analysis
 Version: 0.0.0.9000
 Authors@R: 
     person("Jacob", "Ryba", , "jacobryba@usf.edu", role = c("aut", "cre"))
-Description: A system for priming data for use in ArcGIS, providing analysis to identify trends in linguistic data.
+Description: Description: Provides tools for cleaning, transforming, and analyzing United States Census Bureau datasets for geographic visualization and spatial analysis. The package streamlines the preparation of demographic, economic, and housing indicators for use in ArcGIS Online and other GIS platforms. Functions support variable selection, normalization, geographic identifier standardization, missing-data handling, trend calculation, and generation of analysis-ready outputs at multiple geographic scales. The package is designed to reduce preprocessing time and improve consistency in community assessment, planning, and decision-support workflows.
 Depends: R (>= 3.1.2)
-Imports: dplyr
+Imports: dplyr, tidyr, tidycensus
 License: GPL (>= 3)
 LazyData: true
 Encoding: UTF-8
