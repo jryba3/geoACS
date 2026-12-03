@@ -1,3 +1,9 @@
+#' Clean ACS Data File
+#'
+#' Imports and standardizes an American Community Survey (ACS) data file
+#' exported from the U.S. Census Bureau. The function removes unnecessary
+#' metadata columns, standardizes geographic identifiers, preserves leading
+#' zeros in FIPS codes, and prepares the dataset for longitudinal analysis.
 clean_c16001 <- function(langdata, year) {
 
   df <- read.csv(
@@ -40,7 +46,8 @@ clean_c16001 <- function(langdata, year) {
   names(df) <- names(df) |>
     stringr::str_replace_all("Speak\\.only\\.English", "english_only") |>
     stringr::str_replace_all("Speak\\.English\\.very\\.well", "very_well") |>
-    stringr::str_replace_all("Speak\\.English\\.less\\.than\\.very\\.well", "less_than") |>
+    stringr::str_replace_all("Speak\\.English\\.less\\.than\\.very\\.well",
+                             "less_than") |>
     stringr::str_replace_all("\\.", "_") |>
     stringr::str_replace_all("_+", "_") |>
     stringr::str_remove("_$") |>

@@ -6,7 +6,7 @@ Authors@R:
 Description: Description: Provides tools for cleaning, transforming, and analyzing United States Census Bureau datasets for geographic visualization and spatial analysis. The package streamlines the preparation of demographic, economic, and housing indicators for use in ArcGIS Online and other GIS platforms. Functions support variable selection, normalization, geographic identifier standardization, missing-data handling, trend calculation, and generation of analysis-ready outputs at multiple geographic scales. The package is designed to reduce preprocessing time and improve consistency in community assessment, planning, and decision-support workflows.
 Depends: R (>= 3.1.2)
 Imports: dplyr, stringr, tcltk
-License: GPL (>= 3)
+License: MIT + file LICENSE
 LazyData: true
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)

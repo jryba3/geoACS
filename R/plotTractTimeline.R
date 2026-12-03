@@ -1,3 +1,7 @@
+#' Plot a Tract Timeline
+#'
+#' Creates a line plot showing changes in a selected variable over time for
+#' a specific census tract.
 plot_tract_timeline <- function(data, language, target_geoid) {
   plot_data <- data |>
     dplyr::filter(
@@ -8,7 +12,7 @@ plot_tract_timeline <- function(data, language, target_geoid) {
       value = dplyr::all_of(language)
     ) |>
     dplyr::arrange(as.numeric(year))
-  
+
   ggplot2::ggplot(
     plot_data,
     ggplot2::aes(
