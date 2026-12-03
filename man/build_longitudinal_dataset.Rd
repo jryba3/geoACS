@@ -6,7 +6,22 @@
 \usage{
 build_longitudinal_dataset(output_name)
 }
+\arguments{
+\item{output_name}{Character string specifying the name and path of the
+output CSV file to be created.}
+}
+\value{
+Writes a longitudinal master dataset to disk as a CSV file. The
+dataset contains records from all selected input files combined into a
+single data frame. An error is returned if the selected files do not have
+identical column names.
+}
 \description{
 Combines multiple cleaned ACS datasets into a single longitudinal dataset
 organized by geographic unit and year.
+}
+\examples{
+build_longitudinal_dataset(
+  output_name = "language_master.csv"
+)
 }

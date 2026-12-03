@@ -6,6 +6,30 @@
 \usage{
 clean_c16001(langdata, year)
 }
+\arguments{
+\item{langdata}{Character string giving the path to an ACS C16001 CSV file.
+The file should be downloaded from the U.S. Census Bureau and include the
+standard ACS table structure.}
+
+\item{year}{Numeric or character value identifying the survey year to be
+added to the output dataset.}
+}
+\value{
+Writes a cleaned CSV file to disk with "_clean" appended to the
+original file name. The cleaned dataset includes standardized variable
+names, geographic identifiers (GEOID and FIPS codes), geography level
+classifications, and the supplied survey year.
+
+#' @examples
+clean_c16001(
+langdata = "ACSDT5Y2023.C16001-Data.csv",
+year = 2023
+)
+clean_c16001(
+langdata = file.choose(),
+year = 2023
+)
+}
 \description{
 Imports and standardizes an American Community Survey (ACS) data file
 exported from the U.S. Census Bureau. The function removes unnecessary
