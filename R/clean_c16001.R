@@ -4,6 +4,28 @@
 #' exported from the U.S. Census Bureau. The function removes unnecessary
 #' metadata columns, standardizes geographic identifiers, preserves leading
 #' zeros in FIPS codes, and prepares the dataset for longitudinal analysis.
+#'
+#' @param langdata Character string giving the path to an ACS C16001 CSV file.
+#' The file should be downloaded from the U.S. Census Bureau and include the
+#' standard ACS table structure.
+#'
+#' @param year Numeric or character value identifying the survey year to be
+#' added to the output dataset.
+#'
+#' @return Writes a cleaned CSV file to disk with "_clean" appended to the
+#' original file name. The cleaned dataset includes standardized variable
+#' names, geographic identifiers (GEOID and FIPS codes), geography level
+#' classifications, and the supplied survey year.
+#'
+#' #' @examples
+#' clean_c16001(
+#'   langdata = "ACSDT5Y2023.C16001-Data.csv",
+#'   year = 2023
+#' )
+#' clean_c16001(
+#'   langdata = file.choose(),
+#'   year = 2023
+#' )
 clean_c16001 <- function(langdata, year) {
 
   df <- read.csv(

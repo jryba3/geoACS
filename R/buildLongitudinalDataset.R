@@ -2,6 +2,19 @@
 #'
 #' Combines multiple cleaned ACS datasets into a single longitudinal dataset
 #' organized by geographic unit and year.
+#'
+#' @param output_name Character string specifying the name and path of the
+#' output CSV file to be created.
+#'
+#' @return Writes a longitudinal master dataset to disk as a CSV file. The
+#' dataset contains records from all selected input files combined into a
+#' single data frame. An error is returned if the selected files do not have
+#' identical column names.
+#'
+#' @examples
+#' build_longitudinal_dataset(
+#'   output_name = "language_master.csv"
+#' )
 build_longitudinal_dataset <- function(output_name) {
 
   files <- tcltk::tk_choose.files(
