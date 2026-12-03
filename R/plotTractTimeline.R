@@ -20,7 +20,7 @@
 #' plot_tract_timeline(
 #'   data = lang_data,
 #'   language = "french_haitian_or_cajun",
-#'   target_geoid = "12057000100"
+#'   target_geoid = "11001003302"
 #' )
 plot_tract_timeline <- function(data, language, target_geoid) {
   plot_data <- data |>
