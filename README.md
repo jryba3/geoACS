@@ -5,6 +5,9 @@ Many ACS and Census tables are distributed in formats that are difficult to inte
 
 The package is intended for researchers, planners, GIS professionals, librarians, students, and policymakers who need to work with ACS and Census data over time.
 
+## Using this package
+Because the package is organized as a workflow, the functions should be run in sequence: first clean_c16001() to standardize raw ACS files, then build_longitudinal_dataset() to combine cleaned files, and finally plot_tract_timeline() (or other analysis functions) using the resulting master dataset.
+
 ## AI Use Statement
 Artificial intelligence tools were used during the development of this project to assist with package documentation and code review.
 All package functionality, analysis goals, data-processing logic, and software design decisions were developed and implemented by the author.
