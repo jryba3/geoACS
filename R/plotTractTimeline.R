@@ -38,8 +38,8 @@ plot_tract_timeline <- function(data, language, target_geoid) {
   ggplot2::ggplot(
     plot_data,
     ggplot2::aes(
-      x = year,
-      y = value
+      x = as.numeric(year),
+      y = as.numeric(value)
     )
   ) +
     ggplot2::geom_line(
