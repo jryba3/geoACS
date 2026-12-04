@@ -24,8 +24,8 @@
 #' )
 #'
 #' @export
-plot_tract_timeline <- function(data, language, target_geoid) {
-  plot_data <- data |>
+plot_tract_timeline <- function(cleaned_data, language, target_geoid) {
+  plot_data <- cleaned_data |>
     dplyr::filter(
       geoid == target_geoid
     ) |>
