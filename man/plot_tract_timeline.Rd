@@ -7,6 +7,10 @@
 plot_tract_timeline(data, language, target_geoid)
 }
 \arguments{
+\item{data}{A data frame containing longitudinal ACS language data. The
+data frame must include the variables \code{geoid}, \code{year}, and the language
+variable specified in \code{language}.}
+
 \item{language}{Character string giving the name of the language-related
 variable to plot. The variable must exist as a column in \code{data}.}
 
@@ -21,15 +25,11 @@ over time for the specified census tract.
 Creates a line plot showing changes in a selected variable over time for
 a specific census tract.
 }
-\details{
-#' @param data A data frame containing longitudinal ACS language data. The
-data frame must include the variables \code{geoid}, \code{year}, and the language
-variable specified in \code{language}.
-}
 \examples{
 plot_tract_timeline(
   data = lang_data,
   language = "french_haitian_or_cajun",
-  target_geoid = "12057000100"
+  target_geoid = "11001003302"
 )
+
 }
