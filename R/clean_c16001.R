@@ -84,4 +84,6 @@ clean_c16001 <- function(langdata, year) {
   write.csv(
     df, output_file, row.names = FALSE
   )
+
+  return(df)
 }

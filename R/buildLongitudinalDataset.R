@@ -57,4 +57,6 @@ build_longitudinal_dataset <- function(output_name) {
     output_name,
     row.names = FALSE
   )
+
+  return(master)
 }
