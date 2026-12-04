@@ -17,11 +17,7 @@
 #' )
 #'
 #' @export
-build_longitudinal_dataset <- function(output_name) {
-
-  files <- tcltk::tk_choose.files(
-    multi = TRUE
-  )
+build_longitudinal_dataset <- function(files, output_name) {
 
   datasets <- lapply(
     files,
