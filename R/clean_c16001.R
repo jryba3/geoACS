@@ -17,7 +17,7 @@
 #' names, geographic identifiers (GEOID and FIPS codes), geography level
 #' classifications, and the supplied survey year.
 #'
-#' #' @examples
+#' @examples
 #' clean_c16001(
 #'   langdata = "ACSDT5Y2023.C16001-Data.csv",
 #'   year = 2023
@@ -26,6 +26,8 @@
 #'   langdata = file.choose(),
 #'   year = 2023
 #' )
+#'
+#' @export
 clean_c16001 <- function(langdata, year) {
 
   df <- read.csv(

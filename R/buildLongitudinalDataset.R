@@ -15,6 +15,8 @@
 #' build_longitudinal_dataset(
 #'   output_name = "language_master.csv"
 #' )
+#'
+#' @export
 build_longitudinal_dataset <- function(output_name) {
 
   files <- tcltk::tk_choose.files(

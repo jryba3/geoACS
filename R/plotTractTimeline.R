@@ -3,7 +3,7 @@
 #' Creates a line plot showing changes in a selected variable over time for
 #' a specific census tract.
 #'
-#' #' @param data A data frame containing longitudinal ACS language data. The
+#' @param data A data frame containing longitudinal ACS language data. The
 #' data frame must include the variables `geoid`, `year`, and the language
 #' variable specified in `language`.
 #'
@@ -22,6 +22,8 @@
 #'   language = "french_haitian_or_cajun",
 #'   target_geoid = "11001003302"
 #' )
+#'
+#' @export
 plot_tract_timeline <- function(data, language, target_geoid) {
   plot_data <- data |>
     dplyr::filter(
