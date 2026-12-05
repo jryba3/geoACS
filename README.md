@@ -8,6 +8,49 @@ The package is intended for researchers, planners, GIS professionals, librarians
 ## Using this package
 Because the package is organized as a workflow, the functions should be run in sequence: first clean_c16001() to standardize raw ACS files, then build_longitudinal_dataset() to combine cleaned files, and finally plot_tract_timeline() (or other analysis functions) using the resulting master dataset.
 
+## Example:
+raw_data <- system.file(
+  "extdata",
+  "ACSDT5Y2024.C16001-Data.csv",
+  package = "geoACS"
+)
+
+cleaned <- clean_c16001(
+  raw_file,
+  year = 2024
+)
+
+files <- c(
+  system.file(
+    "extdata",
+    "ACSDT5Y2021.C16001-Data_clean.csv",
+    package = "geoACS"
+  ),
+  system.file(
+    "extdata",
+    "ACSDT5Y2022.C16001-Data_clean.csv",
+    package = "geoACS"
+  ),
+  system.file(
+    "extdata",
+    "ACSDT5Y2023.C16001-Data_clean.csv",
+    package = "geoACS"
+  ),
+  cleaned
+)
+ 
+master <- build_longitudinal_dataset(
+  files = files
+)
+
+print(master)
+
+plot_tract_timeline(
+  master,
+  language = "french_haitian_or_cajun",
+  target_geoid = "11001000702"
+)
+
 ## AI Use Statement
 Artificial intelligence tools were used during the development of this project to assist with package documentation and code review.
 All package functionality, analysis goals, data-processing logic, and software design decisions were developed and implemented by the author.
