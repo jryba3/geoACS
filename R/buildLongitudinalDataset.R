@@ -48,6 +48,11 @@ build_longitudinal_dataset <- function(files, output_name) {
 
   master <- dplyr::bind_rows(datasets)
 
+  class(master) <- c(
+    "geoacs_longitudinal",
+    class(master)
+  )
+
   write.csv(
     master,
     output_name,
