@@ -1,0 +1,21 @@
+"geoid","state_fips","state_county_fips","tract_fips","year","geography_level","geography","geographic_area_name","total_population","english_only","spanish","spanish_very_well","spanish_less_than","french_haitian_or_cajun","french_haitian_or_cajun_very_well","french_haitian_or_cajun_less_than","german_or_other_west_germanic_languages","german_or_other_west_germanic_languages_very_well","german_or_other_west_germanic_languages_less_than"
+"11001000101","11","11001","000101",2022,"tract","1400000US11001000101","Census Tract 1.01; District of Columbia; District of Columbia",1076,831,142,142,0,18,14,4,0,0,0
+"11001000102","11","11001","000102",2022,"tract","1400000US11001000102","Census Tract 1.02; District of Columbia; District of Columbia",3017,2541,244,141,103,53,53,0,38,38,0
+"11001000201","11","11001","000201",2022,"tract","1400000US11001000201","Census Tract 2.01; District of Columbia; District of Columbia",2384,1554,221,200,21,34,34,0,9,9,0
+"11001000202","11","11001","000202",2022,"tract","1400000US11001000202","Census Tract 2.02; District of Columbia; District of Columbia",3810,2766,300,258,42,312,270,42,17,17,0
+"11001000300","11","11001","000300",2022,"tract","1400000US11001000300","Census Tract 3; District of Columbia; District of Columbia",5466,3534,944,797,147,313,263,50,70,70,0
+"11001000400","11","11001","000400",2022,"tract","1400000US11001000400","Census Tract 4; District of Columbia; District of Columbia",1613,1170,131,116,15,40,28,12,12,12,0
+"11001000501","11","11001","000501",2022,"tract","1400000US11001000501","Census Tract 5.01; District of Columbia; District of Columbia",3501,2705,340,310,30,88,74,14,0,0,0
+"11001000502","11","11001","000502",2022,"tract","1400000US11001000502","Census Tract 5.02; District of Columbia; District of Columbia",2999,2336,356,282,74,124,124,0,9,9,0
+"11001000600","11","11001","000600",2022,"tract","1400000US11001000600","Census Tract 6; District of Columbia; District of Columbia",4368,3728,388,342,46,42,42,0,89,89,0
+"11001000702","11","11001","000702",2022,"tract","1400000US11001000702","Census Tract 7.02; District of Columbia; District of Columbia",2907,2081,276,132,144,126,126,0,12,12,0
+"11001000703","11","11001","000703",2022,"tract","1400000US11001000703","Census Tract 7.03; District of Columbia; District of Columbia",2955,2208,344,344,0,0,0,0,0,0,0
+"11001000704","11","11001","000704",2022,"tract","1400000US11001000704","Census Tract 7.04; District of Columbia; District of Columbia",2537,1960,237,202,35,46,46,0,58,58,0
+"11001000802","11","11001","000802",2022,"tract","1400000US11001000802","Census Tract 8.02; District of Columbia; District of Columbia",3126,2292,360,238,122,112,112,0,30,30,0
+"11001000803","11","11001","000803",2022,"tract","1400000US11001000803","Census Tract 8.03; District of Columbia; District of Columbia",2285,1440,276,230,46,145,132,13,0,0,0
+"11001000804","11","11001","000804",2022,"tract","1400000US11001000804","Census Tract 8.04; District of Columbia; District of Columbia",3399,2688,86,72,14,131,108,23,57,57,0
+"11001000902","11","11001","000902",2022,"tract","1400000US11001000902","Census Tract 9.02; District of Columbia; District of Columbia",2167,1808,217,112,105,35,35,0,23,23,0
+"11001000903","11","11001","000903",2022,"tract","1400000US11001000903","Census Tract 9.03; District of Columbia; District of Columbia",2715,2016,288,271,17,126,120,6,30,30,0
+"11001000904","11","11001","000904",2022,"tract","1400000US11001000904","Census Tract 9.04; District of Columbia; District of Columbia",3061,2363,263,232,31,129,9,120,41,41,0
+"11001001002","11","11001","001002",2022,"tract","1400000US11001001002","Census Tract 10.02; District of Columbia; District of Columbia",3317,2491,192,128,64,127,104,23,0,0,0
+"11001001003","11","11001","001003",2022,"tract","1400000US11001001003","Census Tract 10.03; District of Columbia; District of Columbia",2700,2055,217,210,7,230,230,0,0,0,0
