@@ -4,7 +4,7 @@
 \alias{build_longitudinal_dataset}
 \title{Build Longitudinal ACS Dataset}
 \usage{
-build_longitudinal_dataset(output_name)
+build_longitudinal_dataset(files, output_name)
 }
 \arguments{
 \item{output_name}{Character string specifying the name and path of the

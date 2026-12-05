@@ -4,18 +4,18 @@
 \alias{plot_tract_timeline}
 \title{Plot a Tract Timeline}
 \usage{
-plot_tract_timeline(data, language, target_geoid)
+plot_tract_timeline(cleaned_data, language, target_geoid)
 }
 \arguments{
-\item{data}{A data frame containing longitudinal ACS language data. The
-data frame must include the variables \code{geoid}, \code{year}, and the language
-variable specified in \code{language}.}
-
 \item{language}{Character string giving the name of the language-related
 variable to plot. The variable must exist as a column in \code{data}.}
 
 \item{target_geoid}{Character string containing the GEOID of the census
 tract to visualize.}
+
+\item{data}{A data frame containing longitudinal ACS language data. The
+data frame must include the variables \code{geoid}, \code{year}, and the language
+variable specified in \code{language}.}
 }
 \value{
 A ggplot2 object showing changes in the selected language variable
