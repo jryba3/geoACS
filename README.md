@@ -16,7 +16,7 @@ raw_data <- system.file(
 )
 
 cleaned <- clean_c16001(
-  raw_file,
+  raw_data,
   year = 2024
 )
 
@@ -35,12 +35,12 @@ files <- c(
     "extdata",
     "ACSDT5Y2023.C16001-Data_clean.csv",
     package = "geoACS"
-  ),
-  cleaned
+  )
 )
  
 master <- build_longitudinal_dataset(
-  files = files
+  files = files,
+  "tract_master.csv"
 )
 
 print(master)
