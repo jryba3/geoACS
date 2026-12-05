@@ -7,15 +7,15 @@
 plot_tract_timeline(cleaned_data, language, target_geoid)
 }
 \arguments{
+\item{cleaned_data}{A data frame containing longitudinal ACS language data. The
+data frame must include the variables \code{geoid}, \code{year}, and the language
+variable specified in \code{language}.}
+
 \item{language}{Character string giving the name of the language-related
 variable to plot. The variable must exist as a column in \code{data}.}
 
 \item{target_geoid}{Character string containing the GEOID of the census
 tract to visualize.}
-
-\item{data}{A data frame containing longitudinal ACS language data. The
-data frame must include the variables \code{geoid}, \code{year}, and the language
-variable specified in \code{language}.}
 }
 \value{
 A ggplot2 object showing changes in the selected language variable
@@ -27,7 +27,8 @@ a specific census tract.
 }
 \examples{
 plot_tract_timeline(
-  data = lang_data,
+  cleaned_data =  read.csv(system.file("extdata", "tract_master.csv",
+  package = "geoACS")),
   language = "french_haitian_or_cajun",
   target_geoid = "11001003302"
 )

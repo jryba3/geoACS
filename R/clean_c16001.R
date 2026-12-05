@@ -19,13 +19,9 @@
 #'
 #' @examples
 #' clean_c16001(
-#'   langdata = "ACSDT5Y2023.C16001-Data.csv",
-#'   year = 2023
-#' )
-#' clean_c16001(
-#'   langdata = file.choose(),
-#'   year = 2023
-#' )
+#'   langdata = system.file("extdata", "ACSDT5Y2024.C16001-Data.csv",
+#'   package = "geoACS"),
+#'   year = 2024)
 #'
 #' @export
 clean_c16001 <- function(langdata, year) {

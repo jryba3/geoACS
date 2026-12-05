@@ -3,6 +3,10 @@
 #' Combines multiple cleaned ACS datasets into a single longitudinal dataset
 #' organized by geographic unit and year.
 #'
+#' @param files A character vector of file paths to cleaned ACS C16001 CSV files.
+#' All files must have identical column names and structures in order to be
+#' combined into a longitudinal dataset.
+#'
 #' @param output_name Character string specifying the name and path of the
 #' output CSV file to be created.
 #'
@@ -12,7 +16,17 @@
 #' identical column names.
 #'
 #' @examples
+#' \dontshow{
+#' files <- c(
+#' system.file("extdata","ACSDT5Y2021.C16001-Data_clean.csv",
+#' package = "geoACS"),
+#' system.file("extdata","ACSDT5Y2022.C16001-Data_clean.csv",
+#' package = "geoACS"),
+#' system.file("extdata","ACSDT5Y2023.C16001-Data_clean.csv",
+#' package = "geoACS"))
+#' }
 #' build_longitudinal_dataset(
+#'   files,
 #'   output_name = "language_master.csv"
 #' )
 #'
