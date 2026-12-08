@@ -65,9 +65,9 @@ clean_c16001 <- function(langdata, year) {
 
   names(df) <- names(df) |>
     stringr::str_replace_all("Speak\\.only\\.English", "english_only") |>
-    stringr::str_replace_all("Speak\\.English\\.very\\.well", "very_well") |>
+    stringr::str_replace_all("Speak\\.English\\.very\\.well", "hi_eng") |>
     stringr::str_replace_all("Speak\\.English\\.less\\.than\\.very\\.well",
-                             "less_than") |>
+                             "lo_eng") |>
     stringr::str_replace_all("\\.", "_") |>
     stringr::str_replace_all("_+", "_") |>
     stringr::str_remove("_$") |>
